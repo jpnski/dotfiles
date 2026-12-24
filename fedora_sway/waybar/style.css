@@ -231,6 +231,11 @@ label:focus {
     color: #000000;
 }
 
+#custom-wluma {
+    background-color: transparent;
+    color: #000000;
+}
+
 #scratchpad {
     background: rgba(0, 0, 0, 0.2);
 }

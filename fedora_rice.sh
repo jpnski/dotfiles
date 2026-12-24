@@ -61,6 +61,9 @@ cp ~/devel/dotfiles/fedora_sway/swaylock/config ~/.config/swaylock/config
 # waybar
 mkdir -p ~/.config/waybar
 cp ~/devel/dotfiles/fedora_sway/waybar/* ~/.config/waybar/
+mkdir -p ~/.local/bin
+cp ~/devel/dotfiles/fedora_sway/bin/wluma-* ~/.local/bin/
+chmod +x ~/.local/bin/wluma-*
 
 # rofi
 mkdir -p ~/.config/rofi

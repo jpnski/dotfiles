@@ -1,0 +1,6 @@
+#!/bin/sh
+if systemctl --user is-active --quiet wluma.service; then
+  systemctl --user stop wluma.service
+else
+  systemctl --user start wluma.service
+fi

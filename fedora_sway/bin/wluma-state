@@ -1,0 +1,6 @@
+#!/bin/sh
+if systemctl --user is-active --quiet wluma.service; then
+  printf '󰛨'
+else
+  printf '󰛩'
+fi

@@ -12,6 +12,7 @@
   ],
   "modules-right": [
     "idle_inhibitor",
+    "custom/wluma",
     "tray",
     "pulseaudio",
     "network",
@@ -47,6 +48,13 @@
       "activated": " ",
       "deactivated": " "
     }
+  },
+  "custom/wluma": {
+    "exec": "/home/j/.local/bin/wluma-state",
+    "interval": 5,
+    "format": "{}",
+    "tooltip": false,
+    "on-click": "/home/j/.local/bin/wluma-toggle"
   },
   "clock": {
     "timezone": "Europe/Warsaw",
