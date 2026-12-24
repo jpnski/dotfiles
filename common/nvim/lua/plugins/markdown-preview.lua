@@ -14,7 +14,10 @@ return {
           local fname = vim.fn.expand("%:t:r")
           local result = vim.fn.system("pandoc " .. vim.fn.shellescape(vim.fn.expand("%")) ..
                                         " -o " .. vim.fn.shellescape(fname .. ".pdf") ..
-                                        " --pdf-engine=typst -M mainfont=\"DejaVu Sans\" 2>&1")
+                                        " --pdf-engine=typst --template=markdown" ..
+                                        " -M mainfont=\"Liberation Serif\"" ..
+                                        " -V margin=2cm" ..
+                                        " -V papersize=a4 2>&1")
           if vim.v.shell_error == 0 then
             vim.notify("PDF generated: " .. fname .. ".pdf", vim.log.levels.INFO)
           else
